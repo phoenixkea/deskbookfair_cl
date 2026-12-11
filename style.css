@@ -70,19 +70,19 @@ height: 30%;
     }
 
 #hello{
-    top: 212%;
+    top: 232%;
     }
 
 #friends{
     position: absolute;
-    top: 220%;
+    top: 240%;
     left: 80%;
     }
 
 /* the 3 photos sit on top of each other and flick like a gif */
 .photo{
     position: absolute;
-    top: 245%;
+    top: 265%;
     left: 10%;
     width: 45%;
     opacity: 0;
@@ -104,14 +104,14 @@ height: 30%;
 
 #kid{
     position: absolute;
-    top: 262%;
+    top: 282%;
     left: 62%;
     transform: rotate(-4deg);
     }
 
 #nostalgia{
     position: absolute;
-    top: 303%;
+    top: 325%;
     width: 100%;
     font-size: 40px;
     }
@@ -120,32 +120,32 @@ height: 30%;
 /* ---- what is a website ---- */
 
 #website{
-    top: 318%;
+    top: 368%;
     }
 
 #molecule{
     position: absolute;
-    top: 325%;
+    top: 365%;
     left: 80%;
     }
 
 #ilovethenet{
     position: absolute;
-    top: 352%;
-    left: 5%;
+    top: 390%;
+    left: 75%;
     }
 
 #webrings{
     position: absolute;
-    top: 352%;
-    left: 20%;
-    width: 78%;
+    top: 402%;
+    left: 40%;
+    width: 60%;
     font-size: 40px;
     }
 
 #dogs{
     position: absolute;
-    top: 372%;
+    top: 412%;
     left: 5%;
     width: 34%;
     border: 1px solid black;
@@ -154,7 +154,7 @@ height: 30%;
 
 #firstpage{
     position: absolute;
-    top: 377%;
+    top: 417%;
     left: 43%;
     width: 31%;
     border: 1px solid black;
@@ -164,7 +164,7 @@ height: 30%;
 
 #ring{
     position: absolute;
-    top: 425%;
+    top: 465%;
     left: 8%;
     width: 36%;
     border: 1px solid black;
@@ -172,7 +172,7 @@ height: 30%;
 
 #rizq{
     position: absolute;
-    top: 402%;
+    top: 442%;
     left: 76%;
     width: 18%;
     border: 1px solid black;
@@ -180,7 +180,7 @@ height: 30%;
     }
 
 #bright{
-    top: 455%;
+    top: 496%;
     left: 20%;
     width: 75%;
     }
@@ -189,18 +189,18 @@ height: 30%;
 /* ---- where are we now ---- */
 
 #wherenow{
-    top: 485%;
+    top: 545%;
     }
 
 #router{
     position: absolute;
-    top: 492%;
+    top: 552%;
     left: 68%;
     }
 
 #enshit{
     position: absolute;
-    top: 512%;
+    top: 572%;
     left: 35%;
     width: 35%;
     transform: rotate(4deg);
@@ -208,61 +208,60 @@ height: 30%;
 
 #callwave{
     position: absolute;
-    top: 555%;
+    top: 615%;
     left: 33%;
     }
 
 #scrolling{
     position: absolute;
-    top: 565%;
+    top: 625%;
     width: 100%;
     font-size: 40px;
     }
 
 
-/* ---- why make a website ---- */
 
 #whymake{
-    top: 585%;
+    top: 655%;
     }
 
 #whyuse{
     position: absolute;
-    top: 613%;
+    top: 693%;
     left: 34%;
     }
 
 #welcome{
     position: absolute;
-    top: 622%;
+    top: 702%;
     left: 68%;
     width: 25%;
     }
 
 #htmlplace{
     position: absolute;
-    top: 625%;
+    top: 700%;
     left: 5%;
     width: 30%;
     }
 
 #perma{
     position: absolute;
-    top: 655%;
+    top: 735%;
     left: 10%;
     width: 45%;
     }
 
 #links01{
     position: absolute;
-    top: 670%;
+    top: 750%;
     left: 10%;
     font-size: 26px;
     }
 
 #slide{
     position: absolute;
-    top: 682%;
+    top: 762%;
     left: 40%;
     width: 50%;
     transform: rotate(-4deg);
@@ -270,7 +269,7 @@ height: 30%;
 
 #speedrun{
     position: absolute;
-    top: 728%;
+    top: 808%;
     width: 100%;
     font-size: 40px;
     }
@@ -279,24 +278,24 @@ height: 30%;
 /* ---- home to neighbourhood ---- */
 
 #home{
-    top: 745%;
+    top: 845%;
     }
 
 #hub{
     position: absolute;
-    top: 752%;
+    top: 852%;
     left: 72%;
     }
 
 #benches{
-    top: 780%;
+    top: 880%;
     left: 30%;
     width: 65%;
     }
 
 #bench{
     position: absolute;
-    top: 795%;
+    top: 895%;
     left: 35%;
     width: 45%;
     transform: rotate(-4deg);
@@ -304,14 +303,14 @@ height: 30%;
 
 #lan{
     position: absolute;
-    top: 832%;
+    top: 932%;
     left: 5%;
     width: 25%;
     }
 
 #links02{
     position: absolute;
-    top: 845%;
+    top: 945%;
     left: 33%;
     font-size: 26px;
     }
@@ -320,58 +319,121 @@ height: 30%;
 /* ---- what is cranberry lemonade ---- */
 
 #whatiscl{
-    top: 880%;
+    top: 1000%;
     }
 
 #glass{
     position: absolute;
-    top: 885%;
+    top: 1005%;
     left: 78%;
     width: 15%;
     }
 
 #place{
     position: absolute;
-    top: 912%;
+    top: 1075%;
     width: 100%;
     font-size: 40px;
     }
 
 #tux{
     position: absolute;
-    top: 922%;
+    top: 1155%;
     left: 46%;
+    }
+
+/* flicking stacks - they reuse .photo, these just move them around */
+.flick-b{
+    animation-delay: -1s;
+    }
+
+.flick-c{
+    animation-delay: -0.5s;
+    }
+
+/* stacks of 2 flick between two frames instead of three */
+.pair{
+    animation: flick2 1s infinite;
+    }
+
+.pair.flick-b{
+    animation-delay: -0.5s;
+    }
+
+@keyframes flick2{
+    0%, 49.99% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+    }
+
+.stack-id{
+    top: 1008%;
+    left: 40%;
+    width: 25%;
+    }
+
+.stack-events{
+    top: 1090%;
+    left: 8%;
+    width: 30%;
+    }
+
+.stack-posters{
+    top: 1100%;
+    left: 55%;
+    width: 30%;
+    }
+
+/* stacks of 4 flick between four frames */
+.quad{
+    animation: flick4 2s infinite;
+    }
+
+.quad.flick-b{
+    animation-delay: -1.5s;
+    }
+
+.quad.flick-c{
+    animation-delay: -1s;
+    }
+
+.quad.flick-d{
+    animation-delay: -0.5s;
+    }
+
+@keyframes flick4{
+    0%, 24.99% { opacity: 1; }
+    25%, 100% { opacity: 0; }
     }
 
 
 /* ---- an invitation ---- */
 
 #invite{
-    top: 948%;
+    top: 1210%;
     }
 
 #bear{
     position: absolute;
-    top: 975%;
+    top: 1237%;
     left: 75%;
     }
 
 #makesomething{
-    top: 988%;
+    top: 1250%;
     left: 20%;
     width: 52%;
     }
 
 #forever{
     position: absolute;
-    top: 1015%;
+    top: 1277%;
     width: 100%;
     font-size: 40px;
     }
 
 #webring{
     position: absolute;
-    top: 1024%;
+    top: 1286%;
     width: 100%;
     text-align: center;
     font-size: 30px;
@@ -379,7 +441,7 @@ height: 30%;
 
 #member2{
     position: absolute;
-    top: 1032%;
+    top: 1294%;
     left: 34%;
     padding-bottom: 100px;
     }
